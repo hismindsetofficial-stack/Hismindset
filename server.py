@@ -6,6 +6,7 @@ historical claims, generate video, browse the web, or upload/publish content.
 from __future__ import annotations
 
 import json
+import os
 from pathlib import Path
 from typing import Any
 
